@@ -13,7 +13,9 @@ Depends:
     R (>= 3.4)
 Imports:
     SingleCellExperiment,
-    Rcpp
+    Rcpp,
+    tsne,
+    Rtsne
 ```
 
 
