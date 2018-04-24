@@ -14,8 +14,7 @@ Depends:
 Imports:
     SingleCellExperiment,
     Rcpp,
-    tsne,
-    Rtsne
+    dplyr
 ```
 
 
