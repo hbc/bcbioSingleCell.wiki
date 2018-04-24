@@ -1,1 +1,1 @@
-Welcome to the bcbioSingleCell wiki!
+http://bioinformatics.sph.harvard.edu/bcbioSingleCell/
