@@ -1,1 +1,1 @@
-http://bioinformatics.sph.harvard.edu/bcbioSingleCell/
+http://bioinformatics.sph.harvard.edu/bcbioSingleCell
