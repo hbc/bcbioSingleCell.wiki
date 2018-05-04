@@ -30,6 +30,22 @@ Version: 0.0.0.9000
 Depends:
     R (>= 3.4)
 Imports:
+    zinbwave
+```
+
+
+## Build 3
+
+Replace `DESCRIPTION` with:
+
+```
+Package: bcbioSingleCell
+Title: TRAVIS BIOCONDUCTOR CACHE
+Description: TRAVIS BIOCONDUCTOR CACHE
+Version: 0.0.0.9000
+Depends:
+    R (>= 3.4)
+Imports:
     Seurat
 ```
 
