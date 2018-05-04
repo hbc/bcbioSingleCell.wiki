@@ -9,8 +9,6 @@ Package: bcbioSingleCell
 Title: TRAVIS BIOCONDUCTOR CACHE
 Description: TRAVIS BIOCONDUCTOR CACHE
 Version: 0.0.0.9000
-Depends:
-    R (>= 3.4)
 Imports:
     SingleCellExperiment,
     Rcpp,
@@ -25,8 +23,6 @@ Package: bcbioSingleCell
 Title: TRAVIS BIOCONDUCTOR CACHE
 Description: TRAVIS BIOCONDUCTOR CACHE
 Version: 0.0.0.9000
-Depends:
-    R (>= 3.4)
 Imports:
     DESeq2,
     edgeR,
@@ -46,8 +42,6 @@ Package: bcbioSingleCell
 Title: TRAVIS BIOCONDUCTOR CACHE
 Description: TRAVIS BIOCONDUCTOR CACHE
 Version: 0.0.0.9000
-Depends:
-    R (>= 3.4)
 Imports:
     Seurat
 ```
@@ -62,8 +56,6 @@ Package: bcbioSingleCell
 Title: TRAVIS BIOCONDUCTOR CACHE
 Description: TRAVIS BIOCONDUCTOR CACHE
 Version: 0.0.0.9000
-Depends:
-    R (>= 3.4)
 Imports:
     scater,
     scran
